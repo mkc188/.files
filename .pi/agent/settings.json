@@ -16,7 +16,7 @@
     "npm:@monotykamary/pi-retry",
     "npm:pi-invisible-continue",
     "npm:pi-edit-fence",
-    "npm:@matthewfl/pi-simple-goal",
+    "npm:pi-goal-loop",
     "npm:pi-opencode-cli-bridge",
     "npm:@everyx/pi-web-tools",
     "npm:@nilskluewer/pi-subagent",
