@@ -8,7 +8,7 @@
   ],
   "enableInstallTelemetry": false,
   "httpIdleTimeoutMs": 0,
-  "lastChangelogVersion": "1.6.1",
+  "lastChangelogVersion": "1.10.0",
   "packages": [
     "npm:pi-blackhole",
     "npm:better-pi-rewind",
@@ -19,7 +19,7 @@
     "npm:pi-goal-loop",
     "npm:pi-opencode-cli-bridge",
     "npm:@everyx/pi-web-tools",
-    "npm:@nilskluewer/pi-subagent",
+    "npm:pi-basic-subagents",
     "npm:@llblab/pi-telegram"
   ],
   "theme": "dark",
